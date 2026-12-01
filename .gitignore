@@ -1,0 +1,23 @@
+# 依赖
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# 构建产物
+dist/
+src-tauri/target/
+
+# 本地配置（含密钥/端口，不要提交）
+.env
+.env.*
+!.env.example
+.env.local
+.env.production
+
+# 模型文件（很大）
+models/
+
+# 系统文件
+.DS_Store
+Thumbs.db
